@@ -1,1 +1,0 @@
-* [How to test an angular component](https://github.com/ike18t/ng-mocks/wiki/How-to-test-an-angular-component)
